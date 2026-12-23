@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="Mouvement TV Citoyen">
+  <channel id="mouvementtvcitoyen">
+    <display-name lang="fr">MOUVEMENT TV CITOYEN</display-name>
+  </channel>
+  <programme start="20261222000000 +0100" stop="20261222060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261222060000 +0100" stop="20261222120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261222120000 +0100" stop="20261222180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261222180000 +0100" stop="20261223000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261223000000 +0100" stop="20261223060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261223060000 +0100" stop="20261223120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261223120000 +0100" stop="20261223180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261223180000 +0100" stop="20261224000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261224000000 +0100" stop="20261224060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261224060000 +0100" stop="20261224120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261224120000 +0100" stop="20261224180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261224180000 +0100" stop="20261225000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261225000000 +0100" stop="20261225060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261225060000 +0100" stop="20261225120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261225120000 +0100" stop="20261225180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261225180000 +0100" stop="20261226000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261226000000 +0100" stop="20261226060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261226060000 +0100" stop="20261226120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261226120000 +0100" stop="20261226180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261227000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261227000000 +0100" stop="20261227060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261227060000 +0100" stop="20261227120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261227120000 +0100" stop="20261227180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261227180000 +0100" stop="20261228000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261228000000 +0100" stop="20261228060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261228060000 +0100" stop="20261228120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261228120000 +0100" stop="20261228180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261228180000 +0100" stop="20261229000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261229000000 +0100" stop="20261229060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261229060000 +0100" stop="20261229120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261229120000 +0100" stop="20261229180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261229180000 +0100" stop="20261230000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261230000000 +0100" stop="20261230060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261231000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20270101000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270102000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270102060000 +0100" stop="20270102120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270102120000 +0100" stop="20270102180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270102180000 +0100" stop="20270103000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270103000000 +0100" stop="20270103060000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270103060000 +0100" stop="20270103120000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270103120000 +0100" stop="20270103180000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+  <programme start="20270103180000 +0100" stop="20270104000000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+  </programme>
+</tv>
