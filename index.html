@@ -377,7 +377,7 @@
           <a class="btn-direct" href="#direct">DIRECT<small>Regarder la télé en direct</small></a>
           <a class="btn-replay" href="#replay">REPLAY<small>Revoir les vidéos</small></a>
           <a class="btn-grille" href="#grille">GRILLE<small>Les programmes du jour</small></a>
-          <a class="btn-guide" href="#guide">GUIDE<small>En ce moment et ensuite</small></a>
+          <a class="btn-guide" href="#guide">GUIDE<small>Les 14 prochains jours</small></a>
         </div>
       </div>
 
@@ -418,14 +418,14 @@
       <!-- GRILLE -->
       <section id="grille">
         <h2 class="section-title"><span class="bar"></span>La grille des programmes</h2>
-        <p class="section-sub">Pendant les fêtes, Mouvement TV Citoyen diffuse en continu une playlist aléatoire de chansons et de films, jour et nuit.</p>
+        <p class="section-sub">Les programmes du jour sur Mouvement TV Citoyen, d’après le guide de la chaîne.</p>
         <div class="grille-grid" id="grilleGrid"></div>
       </section>
 
       <!-- GUIDE -->
       <section id="guide">
         <h2 class="section-title"><span class="bar"></span>Le guide des programmes</h2>
-        <p class="section-sub">Ce qui passe en ce moment sur la chaîne, et ce qui vient ensuite, aujourd’hui et demain.</p>
+        <p class="section-sub">Ce qui passe en ce moment sur la chaîne, et les programmes des 14 prochains jours.</p>
         <div class="guide-list" id="guideList"></div>
       </section>
 
@@ -560,48 +560,141 @@
         var grilleGrid = document.getElementById("grilleGrid");
         var guideList = document.getElementById("guideList");
 
+        /* ============ Guide réel (epg.xml), 14 prochains jours ============ */
+        var EPG_URL = "epg.xml";
+        var GUIDE_JOURS = 14;
+        var epgProgrammes = null;
+
+        function escHtml(t) {
+          return String(t == null ? "" : t)
+            .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+        }
+        function parseEpgDate(v) {
+          var m = /^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\s*([+-]\d{4})?$/.exec(String(v || "").trim());
+          if (!m) return null;
+          var iso = m[1] + "-" + m[2] + "-" + m[3] + "T" + m[4] + ":" + m[5] + ":" + m[6];
+          if (m[7]) iso += m[7].slice(0, 3) + ":" + m[7].slice(3);
+          var d = new Date(iso);
+          return isNaN(d.getTime()) ? null : d;
+        }
+        function parseEpg(xmlText) {
+          var doc = new DOMParser().parseFromString(xmlText, "text/xml");
+          if (doc.getElementsByTagName("parsererror").length) return null;
+          var nodes = doc.getElementsByTagName("programme");
+          var out = [];
+          for (var i = 0; i < nodes.length; i++) {
+            var n = nodes[i];
+            var start = parseEpgDate(n.getAttribute("start"));
+            var end = parseEpgDate(n.getAttribute("stop"));
+            var titleEl = n.getElementsByTagName("title")[0];
+            var descEl = n.getElementsByTagName("desc")[0];
+            var catEls = n.getElementsByTagName("category");
+            var cats = [];
+            for (var j = 0; j < catEls.length; j++) {
+              var c = (catEls[j].textContent || "").trim();
+              if (c) cats.push(c);
+            }
+            var title = titleEl ? (titleEl.textContent || "").trim() : "";
+            if (start && end && title) {
+              out.push({
+                title: title,
+                desc: descEl ? (descEl.textContent || "").trim() : "",
+                cat: cats.join(" | "),
+                key: "",
+                start: start,
+                end: end
+              });
+            }
+          }
+          out.sort(function (a, b) { return a.start - b.start; });
+          return out.length ? out : null;
+        }
+        function loadEpg() {
+          if (!window.fetch) return;
+          fetch(EPG_URL, { cache: "no-cache" })
+            .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+            .then(function (txt) {
+              var parsed = parseEpg(txt);
+              if (parsed) { epgProgrammes = parsed; renderProgramme(); }
+            })
+            .catch(function () { /* secours : anciens blocs, rien ne casse */ });
+        }
+        function fallbackProgrammes(now) {
+          return programmesFrom(now, 8).map(function (p) {
+            return { title: p.bloc.title, desc: DESC, cat: "", key: p.bloc.key, start: p.start, end: p.end };
+          });
+        }
+        function upcomingProgrammes(now) {
+          if (!epgProgrammes) return fallbackProgrammes(now);
+          var limit = new Date(now.getTime() + GUIDE_JOURS * 86400000);
+          var out = epgProgrammes.filter(function (p) {
+            return p.end > now && p.start < limit;
+          });
+          return out.length ? out : fallbackProgrammes(now);
+        }
+
         function renderProgramme() {
           var now = new Date();
-          var progs = programmesFrom(now, 8);
+          var progs = upcomingProgrammes(now);
           var cur = progs[0], nxt = progs[1];
+          if (!cur) return;
+          var enCours = cur.start <= now && now < cur.end;
           var pct = Math.min(100, Math.max(0,
             ((now - cur.start) / (cur.end - cur.start)) * 100));
 
-          nowWhen.textContent = "EN CE MOMENT · " + fmtHour(cur.start) + " - " + fmtHour(cur.end);
-          nowWhat.textContent = cur.bloc.title;
-          nowNext.textContent = "Ensuite, à " + fmtHour(nxt.start) + " : " + nxt.bloc.title;
-          nowTrait.style.width = pct + "%";
+          nowWhen.textContent = (enCours ? "EN CE MOMENT · " : "BIENTÔT · ") +
+            fmtHour(cur.start) + " - " + fmtHour(cur.end);
+          nowWhat.textContent = cur.title;
+          nowNext.textContent = nxt ?
+            "Ensuite, à " + fmtHour(nxt.start) + " : " + nxt.title : "";
+          nowTrait.style.width = (enCours ? pct : 0) + "%";
 
-          barTitle.textContent = cur.bloc.title;
+          barTitle.textContent = cur.title;
           barHours.textContent = fmtHour(cur.start) + " - " + fmtHour(cur.end);
-          barTrait.style.width = pct + "%";
+          barTrait.style.width = (enCours ? pct : 0) + "%";
 
-          var curIdx = blocAt(now);
-          grilleGrid.innerHTML = BLOCS.map(function (b, i) {
-            var s = startOf(now, b.start);
-            var e = startOf(now, b.end === 24 ? 0 : b.end);
-            return '<article class="bloc ' + b.key + (i === curIdx ? " current" : "") + '">' +
-              (i === curIdx ? '<span class="now-badge">EN CE MOMENT</span>' : "") +
-              '<div class="icon">' + ICONS[b.key] + "</div>" +
-              '<div class="hours">' + fmtHour(s) + " - " + fmtHour(e) + "</div>" +
-              "<h3>" + b.title + "</h3><p>" + DESC + "</p></article>";
+          /* Grille : les programmes d’aujourd’hui (guide réel si chargé) */
+          var todayProgs = progs.filter(function (p) {
+            return p.start.getFullYear() === now.getFullYear() &&
+                   p.start.getMonth() === now.getMonth() &&
+                   p.start.getDate() === now.getDate();
+          });
+          if (enCours && todayProgs.indexOf(cur) === -1) todayProgs.unshift(cur);
+          if (!todayProgs.length) todayProgs = progs.slice(0, 4);
+          grilleGrid.innerHTML = todayProgs.map(function (p) {
+            var isCur = p === cur && enCours;
+            var icon = ICONS[p.key] || ICONS.aprem;
+            return '<article class="bloc ' + escHtml(p.key || "aprem") + (isCur ? " current" : "") + '">' +
+              (isCur ? '<span class="now-badge">EN CE MOMENT</span>' : "") +
+              '<div class="icon">' + icon + "</div>" +
+              '<div class="hours">' + fmtHour(p.start) + " - " + fmtHour(p.end) + "</div>" +
+              "<h3>" + escHtml(p.title) + "</h3>" +
+              (p.cat ? "<p><strong>" + escHtml(p.cat) + "</strong></p>" : "") +
+              (p.desc ? "<p>" + escHtml(p.desc) + "</p>" : "") + "</article>";
           }).join("");
 
+          /* Guide : en ce moment + 14 prochains jours */
           guideList.innerHTML = progs.map(function (p, i) {
-            var pPct = i === 0 ? pct : 0;
-            return '<article class="guide-item' + (i === 0 ? " current" : "") + '">' +
+            var isCur = i === 0 && enCours;
+            return '<article class="guide-item' + (isCur ? " current" : "") + '">' +
               '<div class="time"><div class="h">' + fmtHour(p.start) + "<br />" + fmtHour(p.end) + "</div>" +
-              '<div class="d">' + dayLabel(p.start, now) + "</div></div>" +
+              '<div class="d">' + escHtml(dayLabel(p.start, now)) + "</div></div>" +
               "<div>" +
-              (i === 0 ? '<span class="tag">EN CE MOMENT</span>' :
+              (isCur ? '<span class="tag">EN CE MOMENT</span>' :
+               i === 0 ? '<span class="tag">BIENTÔT</span>' :
                i === 1 ? '<span class="tag next">ENSUITE</span>' : "") +
-              "<h3>" + p.bloc.title + "</h3><p>" + DESC + "</p>" +
-              (i === 0 ? '<div class="trait" aria-hidden="true"><div style="width:' + pPct + '%"></div></div>' : "") +
+              "<h3>" + escHtml(p.title) + "</h3>" +
+              (p.cat ? "<p><strong>" + escHtml(p.cat) + "</strong></p>" : "") +
+              (p.desc ? "<p>" + escHtml(p.desc) + "</p>" : "") +
+              (isCur ? '<div class="trait" aria-hidden="true"><div style="width:' + pct + '%"></div></div>' : "") +
               "</div></article>";
           }).join("");
         }
         renderProgramme();
+        loadEpg();
         setInterval(renderProgramme, 20000);
+        setInterval(loadEpg, 3600000);
 
         /* ============ Lecteur DIRECT (HLS) ============ */
         /* ?cookieCheck=1 : MediaMTX met alors la session dans les adresses
