@@ -272,7 +272,10 @@
         white-space: normal; overflow: visible; overflow-wrap: break-word; max-width: 100%;
       }
       .bloc .hours { white-space: normal; overflow-wrap: break-word; }
-      .bloc { cursor: pointer; }
+      .bloc { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: rgba(255,212,0,0.35); }
+      .bloc img, .guide-item img { pointer-events: none; }
+      .guide-item { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: rgba(255,212,0,0.35); }
+      .guide-item:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
       .bloc:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
       .bloc .tap-hint { margin-top: 10px; color: var(--yellow); font-weight: 800; font-size: 0.85rem; }
       .prog-modal {
@@ -682,6 +685,7 @@
         }
 
         function renderProgramme() {
+          if (typeof progModal !== "undefined" && progModal && progModal.classList.contains("open")) return;
           var now = new Date();
           var progs = upcomingProgrammes(now);
           var cur = progs[0], nxt = progs[1];
@@ -713,7 +717,7 @@
           grilleGrid.innerHTML = todayProgs.map(function (p, idx) {
             var isCur = p === cur && enCours;
             var icon = ICONS[p.key] || ICONS.aprem;
-            return '<article class="bloc ' + escHtml(p.key || "aprem") + (isCur ? " current" : "") + '" data-prog-index="' + idx + '" tabindex="0" role="button" aria-label="Voir les informations : ' + escHtml(p.title) + '">' +
+            return '<article class="bloc ' + escHtml(p.key || "aprem") + (isCur ? " current" : "") + '" data-prog-index="' + idx + '" tabindex="0" role="button" onclick="openGrilleProg(' + idx + ', this)" aria-label="Voir les informations : ' + escHtml(p.title) + '">' +
               (isCur ? '<span class="now-badge">EN CE MOMENT</span>' : "") +
               (p.img ? '<img class="bloc-photo" src="' + escHtml(p.img) + '" alt="Photo du programme ' + escHtml(p.title) + '" loading="lazy" />' : '<div class="icon">' + icon + "</div>") +
               '<div class="hours">' + fmtHour(p.start) + " - " + fmtHour(p.end) + "</div>" +
@@ -724,9 +728,10 @@
           }).join("");
 
           /* Guide : en ce moment + 14 prochains jours */
+          guideProgs = progs;
           guideList.innerHTML = progs.map(function (p, i) {
             var isCur = i === 0 && enCours;
-            return '<article class="guide-item' + (isCur ? " current" : "") + '">' +
+            return '<article class="guide-item' + (isCur ? " current" : "") + '" data-guide-index="' + i + '" tabindex="0" role="button" onclick="openGuideProg(' + i + ', this)" aria-label="Voir les informations : ' + escHtml(p.title) + '">' +
               '<div class="time"><div class="h">' + fmtHour(p.start) + "<br />" + fmtHour(p.end) + "</div>" +
               '<div class="d">' + escHtml(dayLabel(p.start, now)) + "</div></div>" +
               (p.img ? '<img class="guide-photo" src="' + escHtml(p.img) + '" alt="Photo du programme ' + escHtml(p.title) + '" loading="lazy" />' : "") +
@@ -744,6 +749,7 @@
 
         /* ============ Informations d'un programme de la grille (clic) ============ */
         var grilleProgs = [];
+        var guideProgs = [];
         var progModal = document.getElementById("progModal");
         var progImg = document.getElementById("progImg");
         var progWhen = document.getElementById("progWhen");
@@ -772,6 +778,8 @@
           progModal.hidden = true;
           if (lastProgCard) lastProgCard.focus();
         }
+        window.openGrilleProg = function (idx, card) { openProg(grilleProgs[idx], card); };
+        window.openGuideProg = function (idx, card) { openProg(guideProgs[idx], card); };
         grilleGrid.addEventListener("click", function (e) {
           var card = e.target.closest ? e.target.closest("[data-prog-index]") : null;
           if (card) openProg(grilleProgs[Number(card.getAttribute("data-prog-index"))], card);
@@ -780,6 +788,15 @@
           if (e.key !== "Enter" && e.key !== " ") return;
           var card = e.target.closest ? e.target.closest("[data-prog-index]") : null;
           if (card) { e.preventDefault(); openProg(grilleProgs[Number(card.getAttribute("data-prog-index"))], card); }
+        });
+        guideList.addEventListener("click", function (e) {
+          var card = e.target.closest ? e.target.closest("[data-guide-index]") : null;
+          if (card) openProg(guideProgs[Number(card.getAttribute("data-guide-index"))], card);
+        });
+        guideList.addEventListener("keydown", function (e) {
+          if (e.key !== "Enter" && e.key !== " ") return;
+          var card = e.target.closest ? e.target.closest("[data-guide-index]") : null;
+          if (card) { e.preventDefault(); openProg(guideProgs[Number(card.getAttribute("data-guide-index"))], card); }
         });
         progClose.addEventListener("click", closeProg);
         progModal.addEventListener("click", function (e) { if (e.target === progModal) closeProg(); });
