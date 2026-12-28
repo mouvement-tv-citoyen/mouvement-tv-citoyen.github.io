@@ -368,6 +368,14 @@
       /* ---------- Pages Mouvement Citoyen / Union / Contact ---------- */
       .page-head { text-align: center; margin-bottom: 18px; }
       .page-head img.page-logo { width: min(280px, 70vw); height: auto; margin: 0 auto 10px; }
+      .page-head img.page-cover { display: block; width: 100%; height: auto; margin: 0 auto 18px; border-radius: 20px; }
+      /* ---------- Vues séparées : accueil télé / pages / contact ---------- */
+      body[data-view="mouvement-citoyen"] .hero, body[data-view="mouvement-citoyen"] #direct, body[data-view="mouvement-citoyen"] #grille, body[data-view="mouvement-citoyen"] #guide, body[data-view="mouvement-citoyen"] #replay, body[data-view="mouvement-citoyen"] #plateformes, body[data-view="mouvement-citoyen"] #contact,
+      body[data-view="union-parents"] .hero, body[data-view="union-parents"] #direct, body[data-view="union-parents"] #grille, body[data-view="union-parents"] #guide, body[data-view="union-parents"] #replay, body[data-view="union-parents"] #plateformes, body[data-view="union-parents"] #contact { display: none !important; }
+      body:not([data-view="mouvement-citoyen"]) #mouvement-citoyen,
+      body:not([data-view="union-parents"]) #union-parents { display: none !important; }
+      .back-home { display: inline-block; margin: 6px 0 18px; padding: 12px 20px; border-radius: 999px; background: linear-gradient(160deg, #123a8f, #0a1738); border: 2px solid var(--line); color: var(--white); font-weight: 800; text-decoration: none; }
+      .back-home:hover, .back-home:focus-visible { color: var(--yellow); outline: 3px solid var(--yellow); outline-offset: 2px; }
       .contact-box { text-align: center; background: var(--navy-2); border: 2px solid var(--line); border-radius: 20px; padding: 26px 18px; }
       .contact-box a.contact-line { display: block; color: var(--white); font-weight: 800; font-size: clamp(1.05rem, 4vw, 1.5rem); padding: 12px; text-decoration: none; word-break: break-all; }
       .contact-box a.contact-line:hover { color: var(--yellow); }
@@ -530,9 +538,21 @@
         </div>
       </section>
 
+<!-- CONTACT -->
+      <section id="contact">
+        <h2 class="section-title"><span class="bar"></span>Contact</h2>
+        <p class="section-sub">Pour écrire ou appeler Mouvement TV Citoyen :</p>
+        <div class="contact-box">
+          <a class="contact-line" href="mailto:mouvementtvcitoyen@gmail.com">mouvementtvcitoyen@gmail.com</a>
+          <a class="contact-line" href="tel:+33613807121">06 13 80 71 21</a>
+        </div>
+      </section>
+
       <!-- MOUVEMENT CITOYEN -->
       <section id="mouvement-citoyen">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <div class="page-head">
+          <img class="page-cover" src="https://mouvement-tv-citoyen.github.io/couverture-mouvement-citoyen.jpg" alt="Couverture Mouvement Citoyen" loading="lazy" />
           <img class="page-logo" src="https://mouvement-tv-citoyen.github.io/logo-mouvement-citoyen.png" alt="Logo Mouvement Citoyen" loading="lazy" />
           <h2 class="section-title" style="justify-content:center"><span class="bar"></span>Mouvement Citoyen</h2>
           <p class="section-sub">Retrouvez Mouvement Citoyen sur ces plateformes. Appuyez sur le nom d’une plateforme pour ouvrir la page dessus :</p>
@@ -561,7 +581,9 @@
 
       <!-- L'UNION DES PARENTS DESENFANTES -->
       <section id="union-parents">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <div class="page-head">
+          <img class="page-cover" src="https://mouvement-tv-citoyen.github.io/couverture-union-parents-desenfants.jpg" alt="Couverture L'union Des Parents Desenfantes" loading="lazy" />
           <img class="page-logo" src="https://mouvement-tv-citoyen.github.io/logo-union-parents-desenfants.png" alt="Logo L'union Des Parents Desenfantes" loading="lazy" />
           <h2 class="section-title" style="justify-content:center"><span class="bar"></span>L'union Des Parents Desenfantes</h2>
           <p class="section-sub">Retrouvez L'union Des Parents Desenfantes sur ces plateformes. Appuyez sur le nom d’une plateforme pour ouvrir la page dessus :</p>
@@ -585,15 +607,6 @@
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section id="contact">
-        <h2 class="section-title"><span class="bar"></span>Contact</h2>
-        <p class="section-sub">Pour écrire ou appeler Mouvement TV Citoyen :</p>
-        <div class="contact-box">
-          <a class="contact-line" href="mailto:mouvementtvcitoyen@gmail.com">mouvementtvcitoyen@gmail.com</a>
-          <a class="contact-line" href="tel:+33613807121">06 13 80 71 21</a>
-        </div>
-      </section>
       <div class="prog-modal" id="progModal" role="dialog" aria-modal="true" aria-labelledby="progTitle" hidden>
         <div class="prog-card">
           <img id="progImg" alt="" hidden />
@@ -1288,6 +1301,29 @@
             }, opened ? 1200 : 350);
           });
         });
+      })();
+    </script>
+    <script>
+      (function () {
+        "use strict";
+        var pages = { "mouvement-citoyen": true, "union-parents": true };
+        function showView(scroll) {
+          var id = (window.location.hash || "").replace(/^#/, "");
+          if (pages[id]) {
+            document.body.setAttribute("data-view", id);
+            if (scroll) window.scrollTo(0, 0);
+          } else {
+            document.body.removeAttribute("data-view");
+            if (scroll && id) {
+              var target = document.getElementById(id);
+              if (target) target.scrollIntoView();
+            } else if (scroll) {
+              window.scrollTo(0, 0);
+            }
+          }
+        }
+        window.addEventListener("hashchange", function () { showView(true); });
+        showView(false);
       })();
     </script>
   </body>
