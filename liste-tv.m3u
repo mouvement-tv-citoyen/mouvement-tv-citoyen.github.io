@@ -347,6 +347,8 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport3608.fr" tvg-name="Eurosport 360 - 8" tvg-logo="https://zupimages.net/up/26/08/zugl.png"group-title="",Eurosport 360 - 8
 
+#EXTINF:-1 tvg-id="mouvementtvcitoyen" tvg-name="MOUVEMENT TV CITOYEN" tvg-logo="https://mouvement-tv-citoyen.github.io/logo.png"group-title="",MOUVEMENT TV CITOYEN
+https://mouvementtvcitoyen.tail8b45c9.ts.net/mouvementtvcitoyen/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTINF:-1 tvg-id="France3ProvenceAlpes.fr" tvg-name="France 3 Provence Alpes" tvg-logo="https://zupimages.net/up/26/08/t79p.png" group-title="",France 3 Provence Alpes
 https://tvradiozap.eu/921
