@@ -369,9 +369,15 @@
       .page-head { text-align: center; margin-bottom: 18px; }
       .page-head img.page-logo { width: min(280px, 70vw); height: auto; margin: 0 auto 10px; }
       .page-head img.page-cover { display: block; width: 100%; height: auto; margin: 0 auto 18px; border-radius: 20px; }
-      /* ---------- Vues séparées : accueil télé / pages / contact ---------- */
-      body[data-view="mouvement-citoyen"] .hero, body[data-view="mouvement-citoyen"] #direct, body[data-view="mouvement-citoyen"] #grille, body[data-view="mouvement-citoyen"] #guide, body[data-view="mouvement-citoyen"] #replay, body[data-view="mouvement-citoyen"] #plateformes, body[data-view="mouvement-citoyen"] #contact,
-      body[data-view="union-parents"] .hero, body[data-view="union-parents"] #direct, body[data-view="union-parents"] #grille, body[data-view="union-parents"] #guide, body[data-view="union-parents"] #replay, body[data-view="union-parents"] #plateformes, body[data-view="union-parents"] #contact { display: none !important; }
+      /* ---------- Vues séparées : accueil / direct / replay / grille / guide / pages ---------- */
+      /* Première page : accueil seulement (logo, en ce moment, gros boutons,
+         plateformes, contact télé). Direct, Replay, Grille, Guide et les
+         deux pages s'ouvrent chacun sur leur propre vue. */
+      body[data-view] .hero, body[data-view] #plateformes, body[data-view] #contact { display: none !important; }
+      body:not([data-view="direct"]) #direct,
+      body:not([data-view="replay"]) #replay,
+      body:not([data-view="grille"]) #grille,
+      body:not([data-view="guide"]) #guide,
       body:not([data-view="mouvement-citoyen"]) #mouvement-citoyen,
       body:not([data-view="union-parents"]) #union-parents { display: none !important; }
       .back-home { display: inline-block; margin: 6px 0 18px; padding: 12px 20px; border-radius: 999px; background: linear-gradient(160deg, #123a8f, #0a1738); border: 2px solid var(--line); color: var(--white); font-weight: 800; text-decoration: none; }
@@ -379,6 +385,14 @@
       .contact-box { text-align: center; background: var(--navy-2); border: 2px solid var(--line); border-radius: 20px; padding: 26px 18px; }
       .contact-box a.contact-line { display: block; color: var(--white); font-weight: 800; font-size: clamp(1.05rem, 4vw, 1.5rem); padding: 12px; text-decoration: none; word-break: break-all; }
       .contact-box a.contact-line:hover { color: var(--yellow); }
+      .message-form { max-width: 720px; margin: 22px auto 0; text-align: left; }
+      .message-form label { display: block; color: var(--white); font-weight: 800; font-size: 1.1rem; margin: 16px 0 8px; }
+      .message-form input, .message-form textarea { box-sizing: border-box; width: 100%; border: 2px solid var(--line); border-radius: 14px; padding: 14px 16px; font: inherit; font-size: 1.05rem; color: #071a3a; background: #fff; }
+      .message-form textarea { min-height: 150px; resize: vertical; }
+      .message-form input:focus, .message-form textarea:focus { outline: 3px solid var(--yellow); outline-offset: 2px; }
+      .message-form button { display: block; width: 100%; margin-top: 20px; padding: 16px 20px; border: 2px solid var(--white); border-radius: 999px; background: linear-gradient(160deg, #d92335, #8f1020); color: var(--white); font: inherit; font-size: 1.2rem; font-weight: 900; cursor: pointer; }
+      .message-form button:hover, .message-form button:focus-visible { color: var(--yellow); outline: 3px solid var(--yellow); outline-offset: 2px; }
+      .message-help { text-align: center; color: var(--ink-soft); margin: 14px 0 0; }
       .big-buttons a.btn-page { background: linear-gradient(160deg, #123a8f, #0a1738); }
 
       /* ---------- Pied de page ---------- */
@@ -444,6 +458,7 @@
 
       <!-- DIRECT -->
       <section id="direct">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <h2 class="section-title"><span class="bar"></span>Le direct</h2>
         <p class="section-sub">Appuyez sur le gros bouton rouge pour regarder Mouvement TV Citoyen en direct, ici même sur le site.</p>
 
@@ -478,6 +493,7 @@
 
       <!-- GRILLE -->
       <section id="grille">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <h2 class="section-title"><span class="bar"></span>La grille des programmes</h2>
         <p class="section-sub">Les programmes du jour sur Mouvement TV Citoyen, d’après le guide de la chaîne.</p>
         <div class="grille-grid" id="grilleGrid"></div>
@@ -485,6 +501,7 @@
 
       <!-- GUIDE -->
       <section id="guide">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <h2 class="section-title"><span class="bar"></span>Le guide des programmes</h2>
         <p class="section-sub">Ce qui passe en ce moment sur la chaîne, et les programmes des 14 prochains jours.</p>
         <div class="guide-list" id="guideList"></div>
@@ -492,6 +509,7 @@
 
       <!-- REPLAY -->
       <section id="replay">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <h2 class="section-title"><span class="bar"></span>Le replay</h2>
         <p class="section-sub">Revoir les vidéos de Mouvement TV Citoyen quand vous voulez.</p>
         <article class="replay-card">
@@ -545,6 +563,14 @@
         <div class="contact-box">
           <a class="contact-line" href="mailto:mouvementtvcitoyen@gmail.com">mouvementtvcitoyen@gmail.com</a>
           <a class="contact-line" href="tel:+33613807121">06 13 80 71 21</a>
+          <form class="message-form" data-email="mouvementtvcitoyen@gmail.com" data-subject="Message pour Mouvement TV Citoyen">
+            <label for="message-name-tv">Votre nom</label>
+            <input id="message-name-tv" name="nom" type="text" autocomplete="name" />
+            <label for="message-text-tv">Votre message</label>
+            <textarea id="message-text-tv" name="message"></textarea>
+            <button type="submit">Envoyer le message</button>
+            <p class="message-help">Ça ouvre votre mail, vous n’avez plus qu’à appuyer sur Envoyer.</p>
+          </form>
         </div>
       </section>
 
@@ -560,6 +586,14 @@
         <div class="contact-box" style="margin-bottom:18px">
           <a class="contact-line" href="tel:+33613807121">06 13 80 71 21</a>
           <a class="contact-line" href="mailto:mouvementcitoyenm@gmail.com">mouvementcitoyenm@gmail.com</a>
+          <form class="message-form" data-email="mouvementcitoyenm@gmail.com" data-subject="Message pour Mouvement Citoyen">
+            <label for="message-name-mouvement">Votre nom</label>
+            <input id="message-name-mouvement" name="nom" type="text" autocomplete="name" />
+            <label for="message-text-mouvement">Votre message</label>
+            <textarea id="message-text-mouvement" name="message"></textarea>
+            <button type="submit">Envoyer le message</button>
+            <p class="message-help">Ça ouvre votre mail, vous n’avez plus qu’à appuyer sur Envoyer.</p>
+          </form>
         </div>
         <div class="platforms">
           <a href="https://www.youtube.com/@mouvementcitoyen05" target="_blank" rel="noopener noreferrer">YouTube<span class="arrow" aria-hidden="true">↗</span></a>
@@ -591,6 +625,14 @@
         <div class="contact-box" style="margin-bottom:18px">
           <a class="contact-line" href="mailto:luniondesparentsdesenfantes@gmail.com">luniondesparentsdesenfantes@gmail.com</a>
           <a class="contact-line" href="tel:+33663027014">06 63 02 70 14</a>
+          <form class="message-form" data-email="luniondesparentsdesenfantes@gmail.com" data-subject="Message pour L'union Des Parents Desenfantes">
+            <label for="message-name-union">Votre nom</label>
+            <input id="message-name-union" name="nom" type="text" autocomplete="name" />
+            <label for="message-text-union">Votre message</label>
+            <textarea id="message-text-union" name="message"></textarea>
+            <button type="submit">Envoyer le message</button>
+            <p class="message-help">Ça ouvre votre mail, vous n’avez plus qu’à appuyer sur Envoyer.</p>
+          </form>
         </div>
         <div class="platforms">
           <a href="https://www.facebook.com/luniondesparentsdesenfantes" target="_blank" rel="noopener noreferrer">Facebook<span class="arrow" aria-hidden="true">↗</span></a>
@@ -1306,9 +1348,13 @@
     <script>
       (function () {
         "use strict";
-        var pages = { "mouvement-citoyen": true, "union-parents": true };
+        var pages = { "direct": true, "replay": true, "grille": true, "guide": true, "mouvement-citoyen": true, "union-parents": true };
         function showView(scroll) {
           var id = (window.location.hash || "").replace(/^#/, "");
+          if (id !== "direct" && id !== "replay") {
+            var vids = document.querySelectorAll("video");
+            for (var i = 0; i < vids.length; i++) { try { vids[i].pause(); } catch (e) {} }
+          }
           if (pages[id]) {
             document.body.setAttribute("data-view", id);
             if (scroll) window.scrollTo(0, 0);
@@ -1324,6 +1370,25 @@
         }
         window.addEventListener("hashchange", function () { showView(true); });
         showView(false);
+      })();
+    </script>
+    <script>
+      (function () {
+        "use strict";
+        var forms = document.querySelectorAll(".message-form");
+        for (var i = 0; i < forms.length; i++) {
+          (function (form) {
+            form.addEventListener("submit", function (event) {
+              event.preventDefault();
+              var name = form.querySelector("input[name=nom]").value.trim();
+              var message = form.querySelector("textarea[name=message]").value.trim();
+              var body = "Nom : " + name + "\n\nMessage :\n" + message;
+              window.location.href = "mailto:" + form.getAttribute("data-email") +
+                "?subject=" + encodeURIComponent(form.getAttribute("data-subject")) +
+                "&body=" + encodeURIComponent(body);
+            });
+          })(forms[i]);
+        }
       })();
     </script>
   </body>
