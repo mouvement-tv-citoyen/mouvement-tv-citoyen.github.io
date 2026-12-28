@@ -371,15 +371,16 @@
       .page-head img.page-cover { display: block; width: 100%; height: auto; margin: 0 auto 18px; border-radius: 20px; }
       /* ---------- Vues séparées : accueil / direct / replay / grille / guide / pages ---------- */
       /* Première page : accueil seulement (logo, en ce moment, gros boutons,
-         plateformes, contact télé). Direct, Replay, Grille, Guide et les
+         plateformes). Direct, Replay, Grille, Guide, Contact et les
          deux pages s'ouvrent chacun sur leur propre vue. */
-      body[data-view] .hero, body[data-view] #plateformes, body[data-view] #contact { display: none !important; }
+      body[data-view] .hero, body[data-view] #plateformes { display: none !important; }
       body:not([data-view="direct"]) #direct,
       body:not([data-view="replay"]) #replay,
       body:not([data-view="grille"]) #grille,
       body:not([data-view="guide"]) #guide,
       body:not([data-view="mouvement-citoyen"]) #mouvement-citoyen,
-      body:not([data-view="union-parents"]) #union-parents { display: none !important; }
+      body:not([data-view="union-parents"]) #union-parents,
+      body:not([data-view="contact"]) #contact { display: none !important; }
       .back-home { display: inline-block; margin: 6px 0 18px; padding: 12px 20px; border-radius: 999px; background: linear-gradient(160deg, #123a8f, #0a1738); border: 2px solid var(--line); color: var(--white); font-weight: 800; text-decoration: none; }
       .back-home:hover, .back-home:focus-visible { color: var(--yellow); outline: 3px solid var(--yellow); outline-offset: 2px; }
       .contact-box { text-align: center; background: var(--navy-2); border: 2px solid var(--line); border-radius: 20px; padding: 26px 18px; }
@@ -558,6 +559,7 @@
 
 <!-- CONTACT -->
       <section id="contact">
+        <a class="back-home" href="#">← Retour à l’accueil</a>
         <h2 class="section-title"><span class="bar"></span>Contact</h2>
         <p class="section-sub">Pour écrire ou appeler Mouvement TV Citoyen :</p>
         <div class="contact-box">
@@ -1348,7 +1350,7 @@
     <script>
       (function () {
         "use strict";
-        var pages = { "direct": true, "replay": true, "grille": true, "guide": true, "mouvement-citoyen": true, "union-parents": true };
+        var pages = { "direct": true, "replay": true, "grille": true, "guide": true, "mouvement-citoyen": true, "union-parents": true, "contact": true };
         function showView(scroll) {
           var id = (window.location.hash || "").replace(/^#/, "");
           if (id !== "direct" && id !== "replay") {
