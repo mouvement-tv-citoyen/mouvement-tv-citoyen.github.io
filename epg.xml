@@ -164,51 +164,485 @@
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
   </programme>
   <programme start="20270101000000 +0100" stop="20270101060000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270101060000 +0100" stop="20270101120000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270101120000 +0100" stop="20270101180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270101180000 +0100" stop="20270102000000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270102000000 +0100" stop="20270102060000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270102060000 +0100" stop="20270102120000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270102120000 +0100" stop="20270102180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270102180000 +0100" stop="20270103000000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270103000000 +0100" stop="20270103060000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La nuit sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270103060000 +0100" stop="20270103120000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">Le matin sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270103120000 +0100" stop="20270103180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">L'après-midi sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
   </programme>
   <programme start="20270103180000 +0100" stop="20270104000000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La soirée sur Mouvement TV Citoyen</title>
+    <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
+  </programme>
+  <programme start="20270104000000 +0100" stop="20270104010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">La Playlist De Noël</title>
+    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Film</category>
+  </programme>
+  <programme start="20270104010000 +0100" stop="20270104100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270104100000 +0100" stop="20270104204500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Rallye</title>
+    <desc lang="fr">Tous Les Rallyes De La Saison De La France Du Département</desc>
+    <category lang="fr">Sport</category>
+    <category lang="fr">Mécanique</category>
+  </programme>
+  <programme start="20270104204500 +0100" stop="20270104204800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Lundi 4 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270104204800 +0100" stop="20270104205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Lundi 4 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270104205000 +0100" stop="20270104210000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270104210000 +0100" stop="20270104224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Bienvenue Chez Les Ch'tis</title>
+    <desc lang="fr">Habitué au climat du sud de la France, Philippe est muté à Bergues, petite ville du nord de la France. Commence alors son acclimatation chez les Ch'tis.</desc>
+    <category lang="fr">Comédie</category>
+  </programme>
+  <programme start="20270104224500 +0100" stop="20270104225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Lundi 4 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270104225000 +0100" stop="20270104230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Lundi 4 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270104230000 +0100" stop="20270105004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">8 Mile</title>
+    <desc lang="fr">Detroit, 1995. Jimmy, ouvrier, vit avec sa mère Stephanie et sa soeur Lily dans une caravane non loin de «8 Mile», une route qui sépare les quartiers Noirs de ceux des Blancs. Pour ce rappeur blanc, le hip-hop est autant un échappatoire à la misère qu'un moyen d'exprimer ses désirs et ses rêves. Il fréquente un bar où sont organisées des battles de rap. Après une première humiliation, il tente de prendre sa revanche.</desc>
+    <category lang="fr">Drame</category>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270105004500 +0100" stop="20270105005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Lundi 4 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270105005000 +0100" stop="20270105010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Lundi 4 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270105010000 +0100" stop="20270105100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270105100000 +0100" stop="20270105204500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Média</title>
+    <desc lang="fr">Tout Genre De Média</desc>
+    <category lang="fr">Média</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270105204500 +0100" stop="20270105204800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mardi 5 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270105204800 +0100" stop="20270105205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mardi 5 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270105205000 +0100" stop="20270105210000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270105210000 +0100" stop="20270105224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Au Cœur De L'Enquête</title>
+    <desc lang="fr">Le magazine "Au coeur de l'enquête" propose une immersion dans le monde des services d'investigation de la police et de la gendarmerie.</desc>
+    <category lang="fr">Magazine</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270105224500 +0100" stop="20270105225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mardi 5 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270105225000 +0100" stop="20270105230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mardi 5 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270105230000 +0100" stop="20270106004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Enquête D'Action</title>
+    <desc lang="fr">Des sujets forts, qui permettent d'aborder l'époque par sa face cachée, et des reportages spectaculaires, souvent réalisés en immersion.</desc>
+    <category lang="fr">Magazine</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270106004500 +0100" stop="20270106005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mardi 5 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270106005000 +0100" stop="20270106010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mardi 5 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270106010000 +0100" stop="20270106100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270106100000 +0100" stop="20270106203500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Urbex</title>
+    <desc lang="fr">L'urbex (contraction d'urban exploration ou exploration urbaine) consiste à visiter, observer et photographier des lieux construits par l'humain, souvent abandonnés, désaffectés ou difficiles d'accès</desc>
+    <category lang="fr">Photographique</category>
+    <category lang="fr">Documentaire</category>
+  </programme>
+  <programme start="20270106203500 +0100" stop="20270106203800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270106203800 +0100" stop="20270106204000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270106204000 +0100" stop="20270106205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270106205000 +0100" stop="20270106224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Bienvenue Chez Les Bodin's</title>
+    <desc lang="fr">Les Bodin’s décident d’organiser dans leur ferme une grande soirée pour récolter des fonds et reconstruire l’église du village à laquelle Christian a mis le feu accidentellement. Ils invitent les humoristes, acteurs, comédiens, et autres chanteurs qu’ils ont croisés pendant leur tournée ou sur les plateaux télé à se produire sur une scène improvisée dans leur cour, et battent le rappel des voisins et des connaissances. C’est ainsi une soirée haute en couleur et riche en invités détonants qui s’a</desc>
+    <category lang="fr">Comédie</category>
+  </programme>
+  <programme start="20270106224500 +0100" stop="20270106225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270106225000 +0100" stop="20270106230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270106230000 +0100" stop="20270107004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Les Bodin's Bienvenue à La Capitale</title>
+    <desc lang="fr">Christian décide de renouer avec sa mère par le biais d'une émission de télévision. Maria ouvrira-t'elle le rideau ?</desc>
+    <category lang="fr">Comédie</category>
+  </programme>
+  <programme start="20270107004500 +0100" stop="20270107005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270107005000 +0100" stop="20270107010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Mercredi 6 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270107010000 +0100" stop="20270107100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270107100000 +0100" stop="20270107204500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Mouvement Citoyen</title>
+    <desc lang="fr">Manifestation quotidienne Chanson Contre Le Système La Voix Du Peuple Ensemble du peuple</desc>
+    <category lang="fr">Contestation</category>
+    <category lang="fr">Sociale</category>
+  </programme>
+  <programme start="20270107204500 +0100" stop="20270107204800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270107204800 +0100" stop="20270107205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270107205000 +0100" stop="20270107210000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270107210000 +0100" stop="20270107224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Brice De Nice</title>
+    <desc lang="fr">Éternel ado de presque trente ans, délaissé par son père affairiste et une mère absente, Brice a pris pour habitude de réfugier dans ses rêves. Il décide de se créer un personnage et un style bien à lui. Tout comme Bodhi, le héros de "Point Break", son film préféré, Brice attend de surfer sur "sa" vague, à Nice. Il devient, selon ses propres termes, un "surfeur, winner ascendant snowbordeur". Redoutable bretteur du langage, Brice s'est fait une spécialité de "casser" tout et tout le monde par le truchement de ses réparties verbales. Mais un jour, la réalité finit par le rattraper. Son père est arrêté : Brice doit subvenir seul à ses besoins...</desc>
+    <category lang="fr">Comédie</category>
+  </programme>
+  <programme start="20270107224500 +0100" stop="20270107225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270107225000 +0100" stop="20270107230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270107230000 +0100" stop="20270108004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Brice 3</title>
+    <desc lang="fr">Brice est de retour. Le monde a changé, mais pas lui. Quand son meilleur ami, Marius, l'appelle à l'aide, il part dans une grande aventure à l'autre bout du monde... Les voyages forment la « jaunesse » mais restera t'il le roi de la casse ?</desc>
+    <category lang="fr">Comédie</category>
+  </programme>
+  <programme start="20270108004500 +0100" stop="20270108005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270108005000 +0100" stop="20270108010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Jeudi 7 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270108010000 +0100" stop="20270108100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270108100000 +0100" stop="20270108203500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Rallye</title>
+    <desc lang="fr">Tous Les Rallyes De La Saison De La France Du Département</desc>
+    <category lang="fr">Sport</category>
+    <category lang="fr">Mécanique</category>
+  </programme>
+  <programme start="20270108203500 +0100" stop="20270108203800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270108203800 +0100" stop="20270108204000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270108204000 +0100" stop="20270108205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270108205000 +0100" stop="20270108224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">90' Enquêtes</title>
+    <desc lang="fr">Un magazine 100% investigation dont chaque épisode couvre une grande thématique à travers plusieurs reportages et des interventions d'experts.</desc>
+    <category lang="fr">Magazine</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270108224500 +0100" stop="20270108225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270108225000 +0100" stop="20270108230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270108230000 +0100" stop="20270109004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Appels D'Urgence</title>
+    <desc lang="fr">Gros plan sur le quotidien des professionnels des urgences, pompiers, gendarmes, urgentistes, mais aussi membres des brigades des douanes ou vétérinaires.</desc>
+    <category lang="fr">Magazine</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270109004500 +0100" stop="20270109005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270109005000 +0100" stop="20270109010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Vendredi 8 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270109010000 +0100" stop="20270109100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270109100000 +0100" stop="20270109204500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Média</title>
+    <desc lang="fr">Tout Genre De Média</desc>
+    <category lang="fr">Média</category>
+    <category lang="fr">Reportage</category>
+  </programme>
+  <programme start="20270109204500 +0100" stop="20270109204800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Samedi 9 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270109204800 +0100" stop="20270109205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Samedi 9 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270109205000 +0100" stop="20270109210000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270109210000 +0100" stop="20270109224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Santa</title>
+    <desc lang="fr">Le concert Santa est référencé dans notre rubrique Pop / Rock. Lieu : Le Zénith Paris – La Villette, Paris 19e Date du concert : Mercredi 17 Décembre 2025</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270109224500 +0100" stop="20270109225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Samedi 9 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270109225000 +0100" stop="20270109230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Samedi 9 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270109230000 +0100" stop="20270110012000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Soprano</title>
+    <desc lang="fr">Soprano embrase l’Accor Arena dans un show incandescent, porté par une énergie débordante et une communion totale avec le public.  Porté par une énergie communicative, l’artiste marseillais livre un concert spectaculaire de plus de deux heures, mêlant intensité scénique, générosité et émotion. Interprète de nombreux succès tels que « Cosmo », « En feu » ou « Dingue », il s’est imposé comme une figure incontournable de la scène musicale française, récompensé à plusieurs reprises, notamment par tr</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270110012000 +0100" stop="20270110012300 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Samedi 9 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270110012300 +0100" stop="20270110013000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Samedi 9 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270110013000 +0100" stop="20270110100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
+  </programme>
+  <programme start="20270110100000 +0100" stop="20270110204500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Urbex</title>
+    <desc lang="fr">L'urbex (contraction d'urban exploration ou exploration urbaine) consiste à visiter, observer et photographier des lieux construits par l'humain, souvent abandonnés, désaffectés ou difficiles d'accès</desc>
+    <category lang="fr">Photographique</category>
+    <category lang="fr">Documentaire</category>
+  </programme>
+  <programme start="20270110204500 +0100" stop="20270110204800 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270110204800 +0100" stop="20270110205000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270110205000 +0100" stop="20270110210000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Présentation De Votre Soirée</title>
+    <desc lang="fr">Votre Soirée</desc>
+    <category lang="fr">Présentation</category>
+  </programme>
+  <programme start="20270110210000 +0100" stop="20270110224500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Faites Sauter La Banque</title>
+    <desc lang="fr">Un brave commerçant décide de confier ses économies à son banquier qui lui fait acheter des actions. Hélas, les actions s'effondrent. Bien déterminé à récupérer son argent, il décide de creuser avec sa famille un tunnel jusqu'à la chambre forte de la banque. Les incidents se multiplient...</desc>
+    <category lang="fr">Comédie</category>
+    <category lang="fr">Policier</category>
+  </programme>
+  <programme start="20270110224500 +0100" stop="20270110225000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270110225000 +0100" stop="20270110230000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270110230000 +0100" stop="20270111004500 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Carambolages</title>
+    <desc lang="fr">Modeste employé d'une grosse entreprise, Paul Martin rêve d'une prodigieuse ascension sociale. L'âge de mise à la retraite des cadres étant repoussé, il accélère le processus de promotion et fomente les assassinats de tous ses supérieurs.</desc>
+    <category lang="fr">Comédie</category>
+    <category lang="fr">Policier</category>
+  </programme>
+  <programme start="20270111004500 +0100" stop="20270111005000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Météo Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">Météo Du Jour Pendant 3 Jours</desc>
+    <category lang="fr">Météo</category>
+  </programme>
+  <programme start="20270111005000 +0100" stop="20270111010000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Flash Info Dimanche 10 Janvier 2027</title>
+    <desc lang="fr">L'info Du Jour</desc>
+    <category lang="fr">Information</category>
+  </programme>
+  <programme start="20270111010000 +0100" stop="20270111100000 +0100" channel="mouvementtvcitoyen">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Toute Musique et Toutes Les Années Les Hits</desc>
+    <category lang="fr">Musique</category>
   </programme>
 </tv>
