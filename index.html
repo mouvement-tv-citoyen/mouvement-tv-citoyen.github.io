@@ -290,6 +290,9 @@
         letter-spacing: 0.05em; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px;
       }
       .guide-item .tag.next { background: var(--blue); }
+      .guide-photo { flex: none; width: 176px; max-width: 38vw; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: var(--navy-2); }
+      .bloc-photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); margin-bottom: 12px; background: var(--navy-2); }
+      @media (max-width: 560px) { .guide-photo { width: 118px; } .guide-item { gap: 10px; padding: 12px; } .guide-item .time { min-width: 64px; } }
 
       /* ---------- Replay ---------- */
       .replay-card {
@@ -590,6 +593,7 @@
             var titleEl = n.getElementsByTagName("title")[0];
             var descEl = n.getElementsByTagName("desc")[0];
             var catEls = n.getElementsByTagName("category");
+            var iconEl = n.getElementsByTagName("icon")[0];
             var cats = [];
             for (var j = 0; j < catEls.length; j++) {
               var c = (catEls[j].textContent || "").trim();
@@ -601,6 +605,7 @@
                 title: title,
                 desc: descEl ? (descEl.textContent || "").trim() : "",
                 cat: cats.join(" | "),
+                img: iconEl ? (iconEl.getAttribute("src") || "") : "",
                 key: "",
                 start: start,
                 end: end
@@ -622,7 +627,7 @@
         }
         function fallbackProgrammes(now) {
           return programmesFrom(now, 8).map(function (p) {
-            return { title: p.bloc.title, desc: DESC, cat: "", key: p.bloc.key, start: p.start, end: p.end };
+            return { title: p.bloc.title, desc: DESC, cat: "", img: "", key: p.bloc.key, start: p.start, end: p.end };
           });
         }
         function upcomingProgrammes(now) {
@@ -667,7 +672,7 @@
             var icon = ICONS[p.key] || ICONS.aprem;
             return '<article class="bloc ' + escHtml(p.key || "aprem") + (isCur ? " current" : "") + '">' +
               (isCur ? '<span class="now-badge">EN CE MOMENT</span>' : "") +
-              '<div class="icon">' + icon + "</div>" +
+              (p.img ? '<img class="bloc-photo" src="' + escHtml(p.img) + '" alt="Photo du programme ' + escHtml(p.title) + '" loading="lazy" />' : '<div class="icon">' + icon + "</div>") +
               '<div class="hours">' + fmtHour(p.start) + " - " + fmtHour(p.end) + "</div>" +
               "<h3>" + escHtml(p.title) + "</h3>" +
               (p.cat ? "<p><strong>" + escHtml(p.cat) + "</strong></p>" : "") +
@@ -680,6 +685,7 @@
             return '<article class="guide-item' + (isCur ? " current" : "") + '">' +
               '<div class="time"><div class="h">' + fmtHour(p.start) + "<br />" + fmtHour(p.end) + "</div>" +
               '<div class="d">' + escHtml(dayLabel(p.start, now)) + "</div></div>" +
+              (p.img ? '<img class="guide-photo" src="' + escHtml(p.img) + '" alt="Photo du programme ' + escHtml(p.title) + '" loading="lazy" />' : "") +
               "<div>" +
               (isCur ? '<span class="tag">EN CE MOMENT</span>' :
                i === 0 ? '<span class="tag">BIENTÔT</span>' :
