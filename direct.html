@@ -43,7 +43,7 @@
   function cacherBouton() { bouton.style.display = "none"; }
   function lancer() { var p = video.play(); if (p && p.catch) { p.catch(function () { montrerBouton(); }); } }
   if (window.Hls && Hls.isSupported()) {
-    var hls = new Hls({ enableWorker: false, liveSyncDurationCount: 2, maxBufferLength: 30, backBufferLength: 30 });
+    var hls = new Hls({ enableWorker: false, liveSyncDurationCount: 1.5, maxBufferLength: 15, backBufferLength: 15 });
     hls.loadSource(src);
     hls.attachMedia(video);
     hls.on(Hls.Events.ERROR, function (event, data) {
