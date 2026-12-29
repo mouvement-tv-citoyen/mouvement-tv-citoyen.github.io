@@ -26,17 +26,15 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
 <script>
 (function () {
-  var src = "https://mouvementtvcitoyen.tail8b45c9.ts.net/mouvementtvcitoyen/index.m3u8";
+  var src = "https://mouvementtvcitoyen.tail8b45c9.ts.net/mouvementtvcitoyen/index.m3u8?cookieCheck=1";
   var video = document.getElementById("video");
   var bouton = document.getElementById("bouton");
   var son = document.getElementById("son");
   function montrerBouton() { bouton.style.display = "flex"; }
   function cacherBouton() { bouton.style.display = "none"; }
   function lancer() { var p = video.play(); if (p && p.catch) { p.catch(function () { montrerBouton(); }); } }
-  if (video.canPlayType("application/vnd.apple.mpegurl")) {
-    video.src = src;
-  } else if (window.Hls && Hls.isSupported()) {
-    var hls = new Hls({ liveSyncDurationCount: 3 });
+  if (window.Hls && Hls.isSupported()) {
+    var hls = new Hls({ enableWorker: false, liveSyncDurationCount: 2, maxBufferLength: 30, backBufferLength: 30 });
     hls.loadSource(src);
     hls.attachMedia(video);
     hls.on(Hls.Events.ERROR, function (event, data) {
