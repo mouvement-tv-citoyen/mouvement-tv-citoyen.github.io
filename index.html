@@ -329,7 +329,17 @@
       .guide-item .tag.next { background: var(--blue); }
       .guide-photo { flex: none; width: 176px; max-width: 38vw; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); background: var(--navy-2); }
       .bloc-photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 2px solid var(--line); margin-bottom: 12px; background: var(--navy-2); }
-      @media (max-width: 560px) { .guide-photo { width: 118px; } .guide-item { gap: 10px; padding: 12px; } .guide-item .time { min-width: 64px; } }
+      .guide-item { min-width: 0; }
+      .guide-item > div:last-child { min-width: 0; overflow-wrap: break-word; }
+      /* Téléphone : heures + photo en haut de la carte, texte en pleine largeur en dessous, aucun débordement à droite. */
+      @media (max-width: 640px) {
+        .guide-list { grid-template-columns: minmax(0, 1fr); }
+        .guide-item { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 10px; padding: 12px; overflow: hidden; }
+        .guide-item .time { min-width: 0; }
+        .guide-item .time .d { overflow-wrap: break-word; }
+        .guide-photo { width: 100%; max-width: 100%; min-width: 0; }
+        .guide-item > div:last-child { grid-column: 1 / -1; }
+      }
 
       /* ---------- Replay ---------- */
       .replay-card {
