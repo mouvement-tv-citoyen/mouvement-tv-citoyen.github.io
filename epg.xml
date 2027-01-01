@@ -203,84 +203,21 @@
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
     <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
   </programme>
-  <programme start="20270101000000 +0100" stop="20270101060000 +0100" channel="mouvementtvcitoyen">
+  <programme start="20270101000000 +0100" stop="20270102000000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
     <category lang="fr">Musique</category>
     <category lang="fr">Film</category>
     <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
   </programme>
-  <programme start="20270101060000 +0100" stop="20270101120000 +0100" channel="mouvementtvcitoyen">
+  <programme start="20270102000000 +0100" stop="20270103000000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
     <category lang="fr">Musique</category>
     <category lang="fr">Film</category>
     <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
   </programme>
-  <programme start="20270101120000 +0100" stop="20270101180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270101180000 +0100" stop="20270102000000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270102000000 +0100" stop="20270102060000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270102060000 +0100" stop="20270102120000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270102120000 +0100" stop="20270102180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270102180000 +0100" stop="20270103000000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270103000000 +0100" stop="20270103060000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270103060000 +0100" stop="20270103120000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270103120000 +0100" stop="20270103180000 +0100" channel="mouvementtvcitoyen">
-    <title lang="fr">La Playlist De Noël</title>
-    <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Film</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/playlist-noel.jpg" />
-  </programme>
-  <programme start="20270103180000 +0100" stop="20270104000000 +0100" channel="mouvementtvcitoyen">
+  <programme start="20270103000000 +0100" stop="20270104000000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">La Playlist De Noël</title>
     <desc lang="fr">Playlist aléatoire de chansons et de films diffusée en direct sur Mouvement TV Citoyen.</desc>
     <category lang="fr">Musique</category>
