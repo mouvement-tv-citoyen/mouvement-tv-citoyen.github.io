@@ -1,3 +1,3 @@
-#EXTM3U url-tvg="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101" x-tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101" tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101"
+#EXTM3U url-tvg="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933" x-tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933" tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933"
 #EXTINF:-1 tvg-id="mouvementtvcitoyen" tvg-name="MOUVEMENT TV CITOYEN" tvg-logo="https://mouvement-tv-citoyen.github.io/logo.png" group-title="Mouvement TV Citoyen",MOUVEMENT TV CITOYEN
 https://mouvementtvcitoyen.tail8b45c9.ts.net/mouvementtvcitoyen/index.m3u8
