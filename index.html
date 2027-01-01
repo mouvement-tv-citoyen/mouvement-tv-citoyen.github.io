@@ -310,7 +310,7 @@
 
       /* ---------- Guide ---------- */
       .guide-list { display: grid; gap: 10px; }
-      @media (min-width: 900px) { .guide-list { grid-template-columns: 1fr 1fr; } }
+      /* Guide en une seule colonne : en ce moment en haut, puis la suite dans l’ordre, jamais côte à côte. */
       .guide-item {
         display: flex; gap: 16px; align-items: flex-start;
         background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 16px 18px;
