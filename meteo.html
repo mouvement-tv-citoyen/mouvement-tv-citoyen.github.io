@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" type="image/png" href="logo.png?v=2" />
+<title>Météo De La France Et Du 05 — Mouvement TV Citoyen</title>
+<meta name="description" content="La météo en direct de la France, puis la météo du 05 par ville, sur Mouvement TV Citoyen." />
+<style>
+  :root{--navy:#060d24;--blue:#1450c8;--blue-bright:#2f7bff;--red:#e0162b;--yellow:#ffd400;--white:#fff;--ink-soft:#c7d3f2;--card:#0d1c44;--line:rgba(255,255,255,.16)}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(900px 480px at 8% -80px,rgba(20,80,200,.45),transparent 65%),radial-gradient(900px 480px at 96% -60px,rgba(224,22,43,.38),transparent 65%),var(--navy);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px 40px}
+  header{position:sticky;top:0;z-index:10;background:rgba(6,13,36,.94);border-bottom:3px solid var(--yellow)}
+  .topbar{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .topbar img{width:52px;height:52px;border-radius:50%}
+  .name{font-weight:900;text-transform:uppercase;letter-spacing:.03em;line-height:1.05}
+  .name .bleu{color:var(--blue-bright)} .name .rouge{color:#ff4459}
+  .slogan{color:var(--yellow);font-weight:700;font-size:.82rem}
+  .actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;color:#fff;text-decoration:none;font-weight:800;border:2px solid var(--line)}
+  .btn.live{background:var(--red);border-color:var(--red)}
+  .btn.home{background:var(--blue)}
+  h1{text-align:center;text-transform:uppercase;font-size:clamp(1.8rem,6vw,3.2rem);line-height:1.05;margin:28px 0 8px}
+  h1 .bleu{color:var(--blue-bright)} h1 .rouge{color:#ff4459}
+  .intro{text-align:center;color:var(--yellow);font-weight:800;margin:0 0 6px}
+  .maj{text-align:center;color:var(--ink-soft);margin:0 0 10px}
+  h2{display:flex;align-items:center;gap:12px;font-size:clamp(1.35rem,4.5vw,2rem);margin:34px 0 6px}
+  h2 .bar{width:10px;align-self:stretch;border-radius:999px;background:linear-gradient(var(--blue-bright) 0 33%,#fff 33% 66%,var(--red) 66%)}
+  .sub{color:var(--ink-soft);margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  @media(max-width:420px){.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+  .card{background:linear-gradient(160deg,#10245c,var(--card));border:2px solid var(--line);border-top:5px solid var(--yellow);border-radius:18px;padding:16px;min-width:0}
+  .ville{font-weight:900;font-size:1.05rem;line-height:1.2;overflow-wrap:anywhere}
+  .picto{font-size:2.4rem;line-height:1.2;margin:6px 0 2px}
+  .temps{color:#ffe97a;font-weight:800}
+  .temp{font-size:2rem;font-weight:900;margin:6px 0 2px}
+  .details{color:var(--ink-soft);font-size:.92rem;line-height:1.55}
+  .details strong{color:#fff}
+  .etat{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:24px;border:2px dashed var(--line);border-radius:18px}
+  .etat.erreur{color:#fff;border-color:var(--red);background:rgba(224,22,43,.16)}
+  footer{text-align:center;color:var(--ink-soft);margin-top:38px;line-height:1.6}
+  footer a{color:var(--yellow);font-weight:800}
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <img src="logo.png" alt="Logo Mouvement TV Citoyen" />
+    <div>
+      <div class="name"><span class="bleu">Mouvement</span> TV <span class="rouge">Citoyen</span></div>
+      <div class="slogan">La Voix Du Peuple, Le Pouvoir Au Citoyen !</div>
+    </div>
+    <div class="actions">
+      <a class="btn home" href="./">← Retour Au Site</a>
+      <a class="btn live" href="direct.html">EN DIRECT</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>La <span class="bleu">Météo</span> En <span class="rouge">Direct</span></h1>
+  <p class="intro">D’Abord La France, Ensuite Le 05 Ville Par Ville</p>
+  <p class="maj" id="maj">Chargement De La Météo…</p>
+
+  <h2><span class="bar"></span>Météo De La France</h2>
+  <p class="sub">Les Grandes Villes De France, Avec La Température Du Moment.</p>
+  <section class="grid" id="france" aria-live="polite">
+    <div class="etat">Chargement De La Météo De La France…</div>
+  </section>
+
+  <h2><span class="bar"></span>Météo Du 05 Par Ville</h2>
+  <p class="sub">Gap Et Les Villes Et Stations Des Hautes-Alpes, Avec La Température Du Moment.</p>
+  <section class="grid" id="hautesAlpes" aria-live="polite">
+    <div class="etat">Chargement De La Météo Du 05…</div>
+  </section>
+
+  <footer>
+    <p>Données Météo En Direct : <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a></p>
+    <p><a href="./">← Retour Au Site Mouvement TV Citoyen</a> · <a href="direct.html">Regarder Le Direct</a></p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  var france = [
+    ["Paris", 48.8566, 2.3522],
+    ["Marseille", 43.2965, 5.3698],
+    ["Lyon", 45.7640, 4.8357],
+    ["Toulouse", 43.6047, 1.4442],
+    ["Nice", 43.7102, 7.2620],
+    ["Nantes", 47.2184, -1.5536],
+    ["Strasbourg", 48.5734, 7.7521],
+    ["Bordeaux", 44.8378, -0.5792],
+    ["Lille", 50.6292, 3.0573],
+    ["Rennes", 48.1173, -1.6778]
+  ];
+
+  var hautesAlpes = [
+    ["Gap", 44.5596, 6.0780],
+    ["Briançon", 44.8967, 6.6350],
+    ["Embrun", 44.5620, 6.4950],
+    ["Laragne-Montéglin", 44.3180, 5.8230],
+    ["Veynes", 44.5350, 5.8220],
+    ["Saint-Bonnet-En-Champsaur", 44.6790, 6.0790],
+    ["Guillestre", 44.6600, 6.6480],
+    ["L’Argentière-La-Bessée", 44.7900, 6.5600],
+    ["Serres", 44.4300, 5.7100],
+    ["Tallard", 44.5400, 6.0450],
+    ["Chorges", 44.5480, 6.2760],
+    ["Orcières", 44.6950, 6.3230],
+    ["Vars", 44.5710, 6.6900],
+    ["Risoul", 44.6270, 6.6320],
+    ["Montgenèvre", 44.9320, 6.7230]
+  ];
+
+  function temps(code, jour) {
+    var table = {
+      0: [jour ? "☀️" : "🌙", "Ciel Dégagé"],
+      1: ["🌤️", "Peu Nuageux"],
+      2: ["⛅", "Partiellement Nuageux"],
+      3: ["☁️", "Couvert"],
+      45: ["🌫️", "Brouillard"],
+      48: ["🌫️", "Brouillard Givrant"],
+      51: ["🌦️", "Bruine Légère"],
+      53: ["🌦️", "Bruine"],
+      55: ["🌦️", "Bruine Forte"],
+      56: ["🌧️", "Bruine Verglaçante"],
+      57: ["🌧️", "Bruine Verglaçante Forte"],
+      61: ["🌧️", "Pluie Légère"],
+      63: ["🌧️", "Pluie"],
+      65: ["🌧️", "Pluie Forte"],
+      66: ["🌧️", "Pluie Verglaçante"],
+      67: ["🌧️", "Pluie Verglaçante Forte"],
+      71: ["🌨️", "Neige Légère"],
+      73: ["🌨️", "Neige"],
+      75: ["❄️", "Neige Forte"],
+      77: ["❄️", "Grains De Neige"],
+      80: ["🌦️", "Averses Légères"],
+      81: ["🌦️", "Averses"],
+      82: ["🌧️", "Averses Fortes"],
+      85: ["🌨️", "Averses De Neige"],
+      86: ["❄️", "Averses De Neige Fortes"],
+      95: ["⛈️", "Orage"],
+      96: ["⛈️", "Orage Avec Grêle"],
+      99: ["⛈️", "Orage Avec Forte Grêle"]
+    };
+    return table[code] || ["🌡️", "Temps Variable"];
+  }
+
+  function nombre(valeur, unite) {
+    return (typeof valeur === "number" && isFinite(valeur))
+      ? Math.round(valeur) + unite
+      : "—";
+  }
+
+  function carte(ville, donnees) {
+    var actuel = donnees.current || {};
+    var jour = donnees.daily || {};
+    var info = temps(actuel.weather_code, actuel.is_day !== 0);
+    var min = jour.temperature_2m_min && jour.temperature_2m_min[0];
+    var max = jour.temperature_2m_max && jour.temperature_2m_max[0];
+
+    var article = document.createElement("article");
+    article.className = "card";
+
+    var nom = document.createElement("div");
+    nom.className = "ville";
+    nom.textContent = ville;
+
+    var picto = document.createElement("div");
+    picto.className = "picto";
+    picto.setAttribute("aria-hidden", "true");
+    picto.textContent = info[0];
+
+    var libelle = document.createElement("div");
+    libelle.className = "temps";
+    libelle.textContent = info[1];
+
+    var temperature = document.createElement("div");
+    temperature.className = "temp";
+    temperature.textContent = nombre(actuel.temperature_2m, " °C");
+
+    var details = document.createElement("div");
+    details.className = "details";
+    details.innerHTML =
+      "Ressenti : <strong></strong><br>" +
+      "Aujourd’hui : <strong></strong> à <strong></strong><br>" +
+      "Vent : <strong></strong>";
+    var valeurs = details.querySelectorAll("strong");
+    valeurs[0].textContent = nombre(actuel.apparent_temperature, " °C");
+    valeurs[1].textContent = nombre(min, " °C");
+    valeurs[2].textContent = nombre(max, " °C");
+    valeurs[3].textContent = nombre(actuel.wind_speed_10m, " km/h");
+
+    article.append(nom, picto, libelle, temperature, details);
+    return article;
+  }
+
+  function charger(villes, elementId) {
+    var zone = document.getElementById(elementId);
+    var latitudes = villes.map(function (v) { return v[1]; }).join(",");
+    var longitudes = villes.map(function (v) { return v[2]; }).join(",");
+    var url = "https://api.open-meteo.com/v1/forecast" +
+      "?latitude=" + latitudes +
+      "&longitude=" + longitudes +
+      "&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_speed_10m" +
+      "&daily=temperature_2m_max,temperature_2m_min" +
+      "&timezone=Europe%2FParis&forecast_days=1";
+
+    return fetch(url)
+      .then(function (reponse) {
+        if (!reponse.ok) throw new Error("Météo Indisponible");
+        return reponse.json();
+      })
+      .then(function (donnees) {
+        var liste = Array.isArray(donnees) ? donnees : [donnees];
+        if (liste.length !== villes.length) throw new Error("Météo Incomplète");
+        zone.textContent = "";
+        villes.forEach(function (ville, index) {
+          zone.appendChild(carte(ville[0], liste[index]));
+        });
+        return liste[0] && liste[0].current && liste[0].current.time;
+      })
+      .catch(function () {
+        zone.innerHTML = "";
+        var message = document.createElement("div");
+        message.className = "etat erreur";
+        message.textContent = "La Météo Est Momentanément Indisponible. Réessayez Dans Quelques Minutes.";
+        zone.appendChild(message);
+        return null;
+      });
+  }
+
+  Promise.all([
+    charger(france, "france"),
+    charger(hautesAlpes, "hautesAlpes")
+  ]).then(function (heures) {
+    var heure = heures[0] || heures[1];
+    var maj = document.getElementById("maj");
+    if (heure) {
+      var date = new Date(heure);
+      maj.textContent = "Mise À Jour : " + date.toLocaleString("fr-FR", {
+        weekday: "long", day: "numeric", month: "long",
+        hour: "2-digit", minute: "2-digit"
+      });
+    } else {
+      maj.textContent = "La Météo Est Momentanément Indisponible.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
