@@ -813,7 +813,7 @@
         }
         function loadEpg() {
           if (!window.fetch) return;
-          fetch(EPG_URL, { cache: "no-cache" })
+          fetch(EPG_URL + "?v=" + Math.floor(Date.now() / 3600000), { cache: "no-cache" })
             .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
             .then(function (txt) {
               var parsed = parseEpg(txt);
@@ -832,6 +832,15 @@
           var out = epgProgrammes.filter(function (p) {
             return p.end > now && p.start < limit;
           });
+          /* Ne pas finir le guide par Gap répété tout seul après le dernier
+             vrai programme connu : on coupe cette queue, le guide avance
+             tout seul au fil des jours et s'allongera quand le suivi
+             des jours suivants sera ajouté au guide. */
+          var lastReal = -1;
+          for (var i = 0; i < out.length; i++) {
+            if (out[i].title !== "Gap Et Les Hautes-Alpes") lastReal = i;
+          }
+          if (lastReal >= 0 && lastReal < out.length - 1) out = out.slice(0, lastReal + 1);
           return out.length ? out : fallbackProgrammes(now);
         }
 
