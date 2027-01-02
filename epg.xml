@@ -1044,7 +1044,7 @@
   </programme>
   <programme start="20270111210000 +0100" stop="20270111224500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Astérix Et Obélix Au Service De Sa Majesté</title>
-    <desc lang="fr">50 avant Jésus Christ. César a soif de conquêtes. À la tête de ses glorieuses légions, il décide d'envahir cette île située aux limites du monde connu, ce pays mystérieux appelé Brittania, la Bretagne. La victoire est rapide et totale. Enfin... presque. Un petit village breton parvient à lui résister, mais ses forces faiblissent. Cordelia, la reine des Bretons, décide donc d’envoyer son plus fidèle officier, Jolitorax, chercher de l’aide en Gaule, auprès d’un autre petit village, connu pour son opiniâtre résistance aux Romains… Dans le village gaulois en question, Astérix et Obélix sont déjà bien occupés. Le chef leur a en effet confié son neveu Goudurix, une jeune tête à claques fraîchement débarquée de Lutèce, dont ils sont censés faire un homme. Et c'est loin d'être gagné. Quand Jolitorax arrive pour demander de l'aide, on décide de lui confier un tonneau de potion magique, et de le faire escorter par Astérix et Obélix, mais aussi Goudurix, car ce voyage semble une excellente occasion pour parfaire son éducation. Malheureusement, rien ne va se passer comme prévu...</desc>
+    <desc lang="fr">50 Avant Jésus Christ. César A Soif De Conquêtes. À La Tête De Ses Glorieuses Légions, Il Décide D'envahir Cette Île Située Aux Limites Du Monde Connu, Ce Pays Mystérieux Appelé Britannia, La Bretagne. La Victoire Est Rapide Et Totale. Enfin... Presque. Un Petit Village Breton Parvient À Lui Résister, Mais Ses Forces Faiblissent. Cordelia, La Reine Des Bretons, Décide Donc D’envoyer Son Plus Fidèle Officier, Jolitorax, Chercher De L’aide En Gaule, Auprès D’un Autre Petit Village, Connu Pour Son Opiniâtre Résistance Aux Romains… Dans Le Village Gaulois En Question, Astérix Et Obélix Sont Déjà Bien Occupés. Le Chef Leur A En Effet Confié Son Neveu Goudurix, Une Jeune Tête À Claques Fraîchement Débarquée De Lutèce, Dont Ils Sont Censés Faire Un Homme. Et C'est Loin D'être Gagné. Quand Jolitorax Arrive Pour Demander De L'aide, On Décide De Lui Confier Un Tonneau De Potion Magique, Et De Le Faire Escorter Par Astérix Et Obélix, Mais Aussi Goudurix, Car Ce Voyage Semble Une Excellente Occasion Pour Parfaire Son Éducation. Malheureusement, Rien Ne Va Se Passer Comme Prévu...</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Aventure</category>
     <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
@@ -1063,7 +1063,7 @@
   </programme>
   <programme start="20270111230000 +0100" stop="20270112004500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Astérix Et Obélix Contre César</title>
-    <desc lang="fr">Toute la Gaule est occupée. Toute ? Non ! Un petit village résiste encore et toujours à l'envahisseur ! A coup de potiron magique et d'effets spéciaux survitaminés, les irréductibles Astérix et Obélix protègent les gaulois des stratagèmes de l'ignole Détritus !</desc>
+    <desc lang="fr">Toute La Gaule Est Occupée. Toute ? Non ! Un Petit Village Résiste Encore Et Toujours À L'envahisseur ! À Coup De Potion Magique Et D'effets Spéciaux Survitaminés, Les Irréductibles Astérix Et Obélix Protègent Les Gaulois Des Stratagèmes De L'ignoble Détritus !</desc>
     <category lang="fr">Aventure</category>
     <category lang="fr">Comédie</category>
     <category lang="fr">Fantastique</category>
@@ -1152,7 +1152,7 @@
   </programme>
   <programme start="20270112210000 +0100" stop="20270112224500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Au Cœur De L'Enquête</title>
-    <desc lang="fr">Le magazine "Au coeur de l'enquête" propose une immersion dans le monde des services d'investigation de la police et de la gendarmerie.</desc>
+    <desc lang="fr">Le Magazine "Au Cœur De L'enquête" Propose Une Immersion Dans Le Monde Des Services D'investigation De La Police Et De La Gendarmerie.</desc>
     <category lang="fr">Magazine</category>
     <category lang="fr">Reportage</category>
     <icon src="https://mouvement-tv-citoyen.github.io/au-coeur-de-lenquete.jpg" />
@@ -1171,7 +1171,7 @@
   </programme>
   <programme start="20270112230000 +0100" stop="20270113004500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Enquête D'Action</title>
-    <desc lang="fr">Des sujets forts, qui permettent d'aborder l'époque par sa face cachée, et des reportages spectaculaires, souvent réalisés en immersion.</desc>
+    <desc lang="fr">Des Sujets Forts, Qui Permettent D'aborder L'époque Par Sa Face Cachée, Et Des Reportages Spectaculaires, Souvent Réalisés En Immersion.</desc>
     <category lang="fr">Magazine</category>
     <category lang="fr">Reportage</category>
     <icon src="https://mouvement-tv-citoyen.github.io/enquete-daction.jpg" />
@@ -1259,7 +1259,7 @@
   </programme>
   <programme start="20270113210000 +0100" stop="20270113224500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Les Bodin's En Folie</title>
-    <desc lang="fr">Pour fêter leurs 30 ans de carrière, Maria et Christian Bodin quittent leur ferme et débarquent à Paris pour réaliser un rêve fou : un grand spectacle aux Folies Bergères ! Entre souvenirs attendrissants de leurs débuts modestes et leur entrée fracassante dans la capitale, le duo enchaîne gags, sketches et situations improbables.</desc>
+    <desc lang="fr">Pour Fêter Leurs 30 Ans De Carrière, Maria Et Christian Bodin Quittent Leur Ferme Et Débarquent À Paris Pour Réaliser Un Rêve Fou : Un Grand Spectacle Aux Folies Bergère ! Entre Souvenirs Attendrissants De Leurs Débuts Modestes Et Leur Entrée Fracassante Dans La Capitale, Le Duo Enchaîne Gags, Sketches Et Situations Improbables.</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Sketches</category>
     <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
@@ -1278,7 +1278,7 @@
   </programme>
   <programme start="20270113230000 +0100" stop="20270114004500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Les Bodin's Grandeur Nature</title>
-    <desc lang="fr">Une grande saga rurale décapante, dans une vraie ferme, avec de vrais animaux et sans fausse célébrité.</desc>
+    <desc lang="fr">Une Grande Saga Rurale Décapante, Dans Une Vraie Ferme, Avec De Vrais Animaux Et Sans Fausse Célébrité.</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Humour</category>
     <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
@@ -1366,7 +1366,7 @@
   </programme>
   <programme start="20270114210000 +0100" stop="20270114224500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">La Boum 1</title>
-    <desc lang="fr">Vic vit tranquillement entre le lycée, ses parents et Poupette, son arrière-grand-mère. Lorsque sa mère apprend l'existence d'une ancienne maîtresse de son mari, elle décide de "faire un break" mais du haut de ses 13 ans Vic ne pense qu'à sa première boum...</desc>
+    <desc lang="fr">Vic Vit Tranquillement Entre Le Lycée, Ses Parents Et Poupette, Son Arrière-grand-mère. Lorsque Sa Mère Apprend L'existence D'une Ancienne Maîtresse De Son Mari, Elle Décide De "Faire Un Break" Mais Du Haut De Ses 13 Ans Vic Ne Pense Qu'à Sa Première Boum...</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Drame</category>
     <category lang="fr">Romance</category>
@@ -1386,7 +1386,7 @@
   </programme>
   <programme start="20270114230000 +0100" stop="20270115004500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">La Boum 2</title>
-    <desc lang="fr">Vic a maintenant 15 ans. Elle revient d'un voyage en Autriche, retrouve ses copains de lycée et fait la connaissance du beau Philippe...</desc>
+    <desc lang="fr">Vic A Maintenant 15 Ans. Elle Revient D'un Voyage En Autriche, Retrouve Ses Copains De Lycée Et Fait La Connaissance Du Beau Philippe...</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Drame</category>
     <category lang="fr">Romance</category>
@@ -1475,7 +1475,7 @@
   </programme>
   <programme start="20270115210000 +0100" stop="20270115224500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">90' Enquêtes</title>
-    <desc lang="fr">Un magazine 100% investigation dont chaque épisode couvre une grande thématique à travers plusieurs reportages et des interventions d'experts.</desc>
+    <desc lang="fr">Un Magazine 100% Investigation Dont Chaque Épisode Couvre Une Grande Thématique À Travers Plusieurs Reportages Et Des Interventions D'experts.</desc>
     <category lang="fr">Magazine</category>
     <category lang="fr">Reportage</category>
     <icon src="https://mouvement-tv-citoyen.github.io/90-enquetes.jpg" />
@@ -1494,7 +1494,7 @@
   </programme>
   <programme start="20270115230000 +0100" stop="20270116004500 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Appels D'Urgence</title>
-    <desc lang="fr">Gros plan sur le quotidien des professionnels des urgences, pompiers, gendarmes, urgentistes, mais aussi membres des brigades des douanes ou vétérinaires.</desc>
+    <desc lang="fr">Gros Plan Sur Le Quotidien Des Professionnels Des Urgences, Pompiers, Gendarmes, Urgentistes, Mais Aussi Membres Des Brigades Des Douanes Ou Vétérinaires.</desc>
     <category lang="fr">Magazine</category>
     <category lang="fr">Reportage</category>
     <icon src="https://mouvement-tv-citoyen.github.io/appels-urgence.jpg" />
