@@ -742,7 +742,7 @@
           var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
           var that = new Date(d.getFullYear(), d.getMonth(), d.getDate());
           var diff = Math.round((that - today) / 86400000);
-          var dateStr = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+          var dateStr = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/(^|\s)(\S)/g, function (m, a, b) { return a + b.toUpperCase(); });
           if (diff === 0) return "Aujourd’hui · " + dateStr;
           if (diff === 1) return "Demain · " + dateStr;
           return dateStr;

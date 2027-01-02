@@ -246,7 +246,7 @@
       maj.textContent = "Mise À Jour : " + date.toLocaleString("fr-FR", {
         weekday: "long", day: "numeric", month: "long",
         hour: "2-digit", minute: "2-digit"
-      });
+      }).replace(/(^|\s)(\S)/g, function (m, a, b) { return a + b.toUpperCase(); });
     } else {
       maj.textContent = "La Météo Est Momentanément Indisponible.";
     }
