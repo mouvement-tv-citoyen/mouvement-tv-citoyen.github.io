@@ -1,0 +1,19 @@
+name: Renommer APK
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  renommer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renommer
+        run: |
+          mv -f application-1-23-test.apk application.apk
+          rm .github/workflows/renommer-apk.yml
+          ls -l application.apk
+          git config user.name "mouvement-tv-citoyen"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Deposer application-1-23-test.apk en application.apk"
+          git push
