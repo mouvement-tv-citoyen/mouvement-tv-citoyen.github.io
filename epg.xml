@@ -1047,7 +1047,7 @@
     <desc lang="fr">50 Avant Jésus Christ. César A Soif De Conquêtes. À La Tête De Ses Glorieuses Légions, Il Décide D'envahir Cette Île Située Aux Limites Du Monde Connu, Ce Pays Mystérieux Appelé Britannia, La Bretagne. La Victoire Est Rapide Et Totale. Enfin... Presque. Un Petit Village Breton Parvient À Lui Résister, Mais Ses Forces Faiblissent. Cordelia, La Reine Des Bretons, Décide Donc D’envoyer Son Plus Fidèle Officier, Jolitorax, Chercher De L’aide En Gaule, Auprès D’un Autre Petit Village, Connu Pour Son Opiniâtre Résistance Aux Romains… Dans Le Village Gaulois En Question, Astérix Et Obélix Sont Déjà Bien Occupés. Le Chef Leur A En Effet Confié Son Neveu Goudurix, Une Jeune Tête À Claques Fraîchement Débarquée De Lutèce, Dont Ils Sont Censés Faire Un Homme. Et C'est Loin D'être Gagné. Quand Jolitorax Arrive Pour Demander De L'aide, On Décide De Lui Confier Un Tonneau De Potion Magique, Et De Le Faire Escorter Par Astérix Et Obélix, Mais Aussi Goudurix, Car Ce Voyage Semble Une Excellente Occasion Pour Parfaire Son Éducation. Malheureusement, Rien Ne Va Se Passer Comme Prévu...</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Aventure</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/asterix-majeste.svg" />
   </programme>
   <programme start="20270111224500 +0100" stop="20270111225000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Lundi 11 Janvier 2027</title>
@@ -1067,7 +1067,7 @@
     <category lang="fr">Aventure</category>
     <category lang="fr">Comédie</category>
     <category lang="fr">Fantastique</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/asterix-cesar.svg" />
   </programme>
   <programme start="20270112004500 +0100" stop="20270112005000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Lundi 11 Janvier 2027</title>
@@ -1262,7 +1262,7 @@
     <desc lang="fr">Pour Fêter Leurs 30 Ans De Carrière, Maria Et Christian Bodin Quittent Leur Ferme Et Débarquent À Paris Pour Réaliser Un Rêve Fou : Un Grand Spectacle Aux Folies Bergère ! Entre Souvenirs Attendrissants De Leurs Débuts Modestes Et Leur Entrée Fracassante Dans La Capitale, Le Duo Enchaîne Gags, Sketches Et Situations Improbables.</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Sketches</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/les-bodins-en-folie.svg" />
   </programme>
   <programme start="20270113224500 +0100" stop="20270113225000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Mercredi 13 Janvier 2027</title>
@@ -1281,7 +1281,7 @@
     <desc lang="fr">Une Grande Saga Rurale Décapante, Dans Une Vraie Ferme, Avec De Vrais Animaux Et Sans Fausse Célébrité.</desc>
     <category lang="fr">Comédie</category>
     <category lang="fr">Humour</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/les-bodins-grandeur-nature.svg" />
   </programme>
   <programme start="20270114004500 +0100" stop="20270114005000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Mercredi 13 Janvier 2027</title>
@@ -1370,7 +1370,7 @@
     <category lang="fr">Comédie</category>
     <category lang="fr">Drame</category>
     <category lang="fr">Romance</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/la-boum-1.svg" />
   </programme>
   <programme start="20270114224500 +0100" stop="20270114225000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Jeudi 14 Janvier 2027</title>
@@ -1390,7 +1390,7 @@
     <category lang="fr">Comédie</category>
     <category lang="fr">Drame</category>
     <category lang="fr">Romance</category>
-    <icon src="https://mouvement-tv-citoyen.github.io/logo.png" />
+    <icon src="https://mouvement-tv-citoyen.github.io/la-boum-2.svg" />
   </programme>
   <programme start="20270115004500 +0100" stop="20270115005000 +0100" channel="mouvementtvcitoyen">
     <title lang="fr">Météo Jeudi 14 Janvier 2027</title>
