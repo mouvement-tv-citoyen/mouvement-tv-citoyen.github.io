@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933" x-tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933" tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270101-1933"
+#EXTM3U url-tvg="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270102-0403" x-tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270102-0403" tvg-url="https://mouvement-tv-citoyen.github.io/epg.xml?v=20270102-0403"
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1" tvg-logo="https://zupimages.net/up/26/08/cr0a.png"group-title="",TF1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="France2.fr" tvg-name="France 2" tvg-logo="https://zupimages.net/up/26/08/nsr3.png"group-title="",FRANCE 2
